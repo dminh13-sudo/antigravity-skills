@@ -18,3 +18,5 @@
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Skill | 26 engineering skills chuẩn production cho coding agent | `npx skills add addyosmani/agent-skills` (`--list` để chọn lẻ) |
 | [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | Framework / Skill | Framework xây dựng app AI agent (JS/Go/Python/Dart) | `npx skills add genkit-ai/skills` (chọn `--skill developing-genkit-js/go/python/dart`) |
 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | MCP | MCP server mã nguồn mở kết nối database cho agent | `npx @toolbox-sdk/server --config tools.yaml` |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Skill / CLI | Tạo & chỉnh sửa video bằng HTML rồi render ra MP4 cho coding agent | `npx skills add heygen-com/hyperframes` (chọn Core Skills, hoặc `npx hyperframes skills update`) |
+| [blader/humanizer](https://github.com/blader/humanizer) | Skill | Xóa các dấu hiệu văn phong AI (dựa theo hướng dẫn Wikipedia) để văn bản tự nhiên như người viết | `npx skills add blader/humanizer` (hoặc copy `SKILL.md` vào `.agents/skills/humanizer/`) |
