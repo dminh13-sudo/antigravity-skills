@@ -16,7 +16,6 @@
 | [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | CLI | CLI gọi trực tiếp Gemini API | `curl -fsSL https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.sh \| bash` (hoặc `go install github.com/google-gemini/gemini-api-cli/cmd/gemini-api@latest`) |
 | [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | Reference | Ví dụ & hướng dẫn dùng Gemini API | `git clone https://github.com/google-gemini/cookbook` |
 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skill | Bộ skill cho Gemini API, SDK và tương tác agent | `npx skills add google-gemini/gemini-skills` (`--list` để xem danh sách) |
-| [google/adk-python](https://github.com/google/adk-python) | SDK | Xây dựng, đánh giá và deploy AI agent bằng Python | `pip install google-adk` |
 | [google/adk-recipes](https://github.com/google/adk-recipes) | Skill / Recipe | Mẫu agent & plugin dọc dùng với ADK (có `SKILL.md`) | `git clone https://github.com/google/adk-recipes` (cần `google-adk`) |
 | [google/agents-cli](https://github.com/google/agents-cli) | CLI / Skill | Tạo, eval và deploy AI agent lên Google Cloud | `uvx google-agents-cli setup` & `npx skills add google/agents-cli` |
 | [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) | Template / CLI | Khởi tạo template agent production (CI/CD, eval, observability) lên GCP | `uvx google-agents-cli create my-agent` |
@@ -25,7 +24,6 @@
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Skill | Bộ skill thiết kế UI dùng cùng Stitch MCP server | `npx skills add google-labs-code/stitch-skills --skill '*'` |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Plugin / Skill | Thiết kế kiến trúc & review code theo mô hình Elephant-Goldfish | `agy plugin install https://github.com/google/elephant-goldfish-model` (hoặc `/plugin` trong IDE) |
 | [google/ax](https://github.com/google/ax) | Runtime / CLI | Runtime điều phối (orchestration) cho multi-agent của Google | `curl -fsSL https://github.com/google/ax/releases/latest/download/install.sh \| sh` |
-| [a2aproject/A2A](https://github.com/a2aproject/A2A) | Protocol / SDK | Giao thức Agent-to-Agent để các agent giao tiếp với nhau | Python: `pip install a2a-sdk` / JS: `npm i @a2a-js/sdk` |
 | [google/agentmesh](https://github.com/google/agentmesh) | Network / CLI | Mạng riêng (mesh) kết nối các AI agent | `curl -sL https://google.github.io/agentmesh/install.sh \| bash` (hoặc `brew install agentmesh`) |
 | [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | Framework / Skill | Framework xây dựng app AI agent (JS/Go/Python/Dart) | `npx skills add genkit-ai/skills` (chọn `--skill developing-genkit-js/go/python/dart`) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP | Kết nối Chrome DevTools trực tiếp cho coding agent | `npm i -g chrome-devtools-mcp@latest` (hoặc `npx chrome-devtools-mcp@latest` trong `mcp_config.json`) |
