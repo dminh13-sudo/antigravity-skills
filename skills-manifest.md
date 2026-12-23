@@ -20,3 +20,4 @@
 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | MCP | MCP server mã nguồn mở kết nối database cho agent | `npx @toolbox-sdk/server --config tools.yaml` |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Skill / CLI | Tạo & chỉnh sửa video bằng HTML rồi render ra MP4 cho coding agent | `npx skills add heygen-com/hyperframes` (chọn Core Skills, hoặc `npx hyperframes skills update`) |
 | [blader/humanizer](https://github.com/blader/humanizer) | Skill | Xóa các dấu hiệu văn phong AI (dựa theo hướng dẫn Wikipedia) để văn bản tự nhiên như người viết | `npx skills add blader/humanizer` (hoặc copy `SKILL.md` vào `.agents/skills/humanizer/`) |
+| [morluto/rea](https://github.com/morluto/rea) | Skill / MCP | Reverse engineer ứng dụng desktop, Android, web và binary gốc (dịch ngược hành vi & code) | `npx rea-agents setup` (cần Node.js; có sẵn `.agents/` & `mcp.json`) |
