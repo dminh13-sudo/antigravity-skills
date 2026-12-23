@@ -35,6 +35,7 @@
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Skill | Chống AI slop khi thiết kế UI (50 phong cách + tự rà soát bằng `sloplint`) | `npx skills add nutlope/hallmark` (thêm `-g` để cài toàn cục) |
 | [heydamir/unslop](https://github.com/heydamir/unslop) | Skill | Sửa giao diện vibecode/đậm mùi AI có sẵn thành giao diện chuẩn thiết kế | `git clone https://github.com/heydamir/unslop .agents/skills/unslop` |
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Skill | Biến ý tưởng, kế hoạch hoặc codebase thành sơ đồ tương tác (10 loại diagram, Architecture Diagnosis, PR walkthrough) | `npx skills add tt-a1i/archify` (hoặc `git clone --filter=blob:none https://github.com/tt-a1i/archify.git`) |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Skill / Rules | Bộ nguyên tắc coding chống các lỗi phổ biến của LLM (suy đoán bừa, sửa lan man, code thừa) dựa trên đúc kết của Andrej Karpathy | `npx skills add multica-ai/andrej-karpathy-skills` (hoặc copy `skills/` vào `.agents/skills/` / `CLAUDE.md` vào `AGENTS.md`) |
 
 ## Có sẵn trong Antigravity Plugins (bật trực tiếp, không cần clone)
 
