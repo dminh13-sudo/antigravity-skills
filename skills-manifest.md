@@ -1,5 +1,7 @@
 # Skills Manifest
 
+## Cài thêm từ GitHub / CLI
+
 | Repo | Loại | Dùng khi | Cách cài |
 | :--- | :--- | :--- | :--- |
 | [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) | MCP | Lưu trí nhớ dài hạn (Markdown / Obsidian) | `uvx basic-memory mcp` (thêm vào `mcp_config.json`) |
@@ -30,3 +32,19 @@
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Skill | Art direction & thiết kế frontend có gu, dùng ảnh tham chiếu và kiểm tra qua trình duyệt tránh UI AI đại trà | `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend` (hoặc bỏ `--skill` để cài cả bộ) |
 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skill / Plugin | Bộ skill sáng tạo & thử nghiệm từ team Gemini (`deep-research`, `gemini-frontend-design`, `nano-banana-parallax`) | `npx skills add google-gemini/demolab --skill deep-research` (hoặc cài toàn bộ) |
 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | Antigravity Plugin | Nâng cấp giao diện Antigravity 2.0 (9 ngôn ngữ, layout gọn, theo dõi context/cache, session branch, bảng usage local) | Tải [Releases](https://github.com/WhiteBr1ck/agy-powertools/releases) hoặc `git clone`, chạy `.\install.ps1` (Windows) / `./install.sh` (macOS/Linux) hoặc xem `docs/INSTALL_AGENT.md` |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Skill | Chống AI slop khi thiết kế UI (50 phong cách + tự rà soát bằng `sloplint`) | `npx skills add nutlope/hallmark` (thêm `-g` để cài toàn cục) |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | Skill | Sửa giao diện vibecode/đậm mùi AI có sẵn thành giao diện chuẩn thiết kế | `git clone https://github.com/heydamir/unslop .agents/skills/unslop` |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Skill | Biến ý tưởng, kế hoạch hoặc codebase thành sơ đồ tương tác (10 loại diagram, Architecture Diagnosis, PR walkthrough) | `npx skills add tt-a1i/archify` (hoặc `git clone --filter=blob:none https://github.com/tt-a1i/archify.git`) |
+
+## Có sẵn trong Antigravity Plugins (bật trực tiếp, không cần clone)
+
+| Plugin ID (Antigravity) | Repo gốc | Dùng khi |
+| :--- | :--- | :--- |
+| `chrome-devtools-plugin` (*Chrome DevTools*) | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Kết nối Chrome DevTools trực tiếp cho coding agent (debug, automation, Lighthouse) |
+| `egm` (*Elephant-Goldfish Model*) | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Thiết kế kiến trúc & review kế hoạch/code với góc nhìn độc lập |
+| `gemini-api` (*Gemini API*) | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Bộ skill cho Gemini API, SDK, Live API, Interactions API & Gemini API CLI |
+| `stitch` (*Stitch Design*) | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Thiết kế UI trên canvas & chuyển đổi design-to-code với Stitch |
+| `google-cloud-developer`, `google-developer-knowledge`, `firebase`, `flutter`, `android-cli-plugin`... | [google/skills](https://github.com/google/skills) | Bộ Agent Skills chính thức cho các sản phẩm & công nghệ của Google |
+| `graphify` (*Graphify*) | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Biến codebase, docs, SQL schemas thành knowledge graph để truy vấn & truy vết tác động thay đổi |
+| `modern-web-guidance-plugin` (*Modern Web Guidance*) | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Bộ hướng dẫn chuẩn web hiện đại từ nhóm Chrome, Edge, Firefox & MDN |
+| `superpowers` (*Superpowers*) | [obra/superpowers](https://github.com/obra/superpowers) | Quy trình lập trình chuẩn cho AI agent (brainstorm, plan, TDD, review, subagent) |
