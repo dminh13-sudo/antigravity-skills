@@ -1,9 +1,9 @@
-# Skills Manifest
+# Skills Manifest — Tổng hợp Repo AI Agent đã đào
 
-Danh sách các repository chứa Agent Skills sưu tầm được.
-
-## Danh sách Skill Repos
-
-| Tên | Link Repo | Mô tả | Ghi chú |
-| --- | --- | --- | --- |
-| `ponytail` | https://github.com/DietrichGebert/ponytail | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote (tư duy YAGNI, tránh over-engineering). | Hỗ trợ `.agents/`, `skills/`, `AGENTS.md`, `gemini-extension.json` |
+| Ngày | Repo | Nhóm | Ngôn ngữ / Giấy phép | Công dụng chính | Cài / dùng nhanh (Antigravity / Local) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 19/12/2026 | [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) | Memory / Knowledge Graph | Python · AGPL-3.0 | Lưu trí nhớ dài hạn của agent thành Markdown thuần (SQLite FTS5), tương thích hai chiều với Obsidian qua MCP. | `uvx basic-memory mcp` (thêm vào `mcp_config.json`) |
+| 20/12/2026 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Sandbox MCP / Tiết kiệm token | TypeScript (Node.js) · Elastic License v2 | Chạy lệnh nặng trong sandbox local, index output bằng SQLite FTS5 để giữ log/file lớn ngoài context window. | `npm i -g context-mode && context-mode setup` *(hoặc plugin cộng đồng: [calvinxxw/context-mode-antigravity](https://github.com/calvinxxw/context-mode-antigravity), [Domush/antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode))* |
+| 21/12/2026 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Browser Automation CLI / MCP | Rust · Apache-2.0 | Điều khiển trình duyệt bằng cây accessibility dạng text + mã ref (`@e1`) thay vì ảnh chụp để tiết kiệm token; hỗ trợ bám Chrome đang mở (`--auto-connect`). | `npm install -g agent-browser && agent-browser install` (hoặc chạy `agent-browser mcp`) |
+| 22/12/2026 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | CLI Proxy nén output | Rust · Apache-2.0 (`rtk-oss`) / Apache-2.0 + BUSL-1.1 | Nén 60–90% output của 100+ lệnh dev (`git`, `test`, `docker`, `grep`...) dưới 25 ms, không phá prompt cache, có `rtk gain` đo hiệu quả. | `winget install rtk-ai.rtk && rtk init -g --agent antigravity` |
+| 23/12/2026 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Coding Skill / Ruleset | Markdown (`SKILL.md` / `AGENTS.md`) · MIT | Chống over-engineering theo tư duy YAGNI, ưu tiên tái sử dụng code/stdlib có sẵn để giảm code và token mà vẫn giữ test & bảo mật. | Copy `AGENTS.md` vào gốc project hoặc cài `skills/ponytail/SKILL.md` |
