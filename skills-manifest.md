@@ -50,3 +50,16 @@
 | `graphify` (*Graphify*) | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Biến codebase, docs, SQL schemas thành knowledge graph để truy vấn & truy vết tác động thay đổi |
 | `modern-web-guidance-plugin` (*Modern Web Guidance*) | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Bộ hướng dẫn chuẩn web hiện đại từ nhóm Chrome, Edge, Firefox & MDN |
 | `superpowers` (*Superpowers*) | [obra/superpowers](https://github.com/obra/superpowers) | Quy trình lập trình chuẩn cho AI agent (brainstorm, plan, TDD, review, subagent) |
+
+## Cấu hình MCP mẫu (`~/.gemini/config/mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--no-usage-statistics", "--slim"]
+    }
+  }
+}
+```
